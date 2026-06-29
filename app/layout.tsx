@@ -3,7 +3,7 @@ import './globals.css'
 import { Providers } from '@/components/providers'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://photofitindia.example'),
+  metadataBase: new URL('https://cnic-number-lookup.vercel.app'),
   title: {
     default: 'PhotoFitIndia — Free Photo & Signature Resizer for Exams',
     template: '%s | PhotoFitIndia',
@@ -27,6 +27,9 @@ export const metadata: Metadata = {
     type: 'website',
   },
   robots: { index: true, follow: true },
+  verification: {
+    google: 'emGwoC8k_HWLDHT7bLmbo3XREcYX7qLSjdYUdWMusW8',
+  },
 }
 
 export const viewport = {
